@@ -17,6 +17,8 @@
   const panels = new Map(ORDER.map((id) => [id, document.getElementById(id)]));
   const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
   let current = null;
+  const seen = new Set();
+  let seenTimer = 0;
   let scene = null;
 
   function activate(id, { setHash = false } = {}) {
@@ -24,6 +26,12 @@
     if (setHash && location.hash !== "#" + id) history.replaceState(null, "", "#" + id);
     if (id === current) return;
     current = id;
+    // visitor statistics: a tab counts once per visit, and only if it stays open for two seconds
+    clearTimeout(seenTimer);
+    if (!seen.has(id)) seenTimer = setTimeout(() => {
+      seen.add(id);
+      if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "/portfolio/tab/" + id, title: id, event: true });
+    }, 2000);
     for (const [pid, el] of panels) el.hidden = pid !== id;
     for (const t of tabs) {
       const on = t.dataset.panel === id;
