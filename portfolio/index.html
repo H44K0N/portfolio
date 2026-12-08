@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Haakon Meyer Tischbein</title>
+    <meta name="description" content="Final-year Applied Computer Technology student at OsloMet. I have built four apps that I use every day and I run the server they live on. Looking for a full-time job from summer 2027.">
+    <meta name="theme-color" content="#f3efe7">
+    <link rel="icon" type="image/svg+xml" href="../static/favicon.svg?v=3">
+    <link rel="preload" href="../static/fonts/Libron-Regular.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="style.css?v=13">
+    <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+    <header class="top">
+        <a href="/" class="mark">Haakon Meyer Tischbein <span>tischbein.dev</span></a>
+        <a class="hire" href="#about" data-goto="about">Open to graduate roles · summer 2027</a>
+    </header>
+
+    <nav class="tabs" aria-label="Projects and pages">
+        <a href="#about" data-panel="about">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 6v20M23 6v20M9 16h14"/></svg>
+            <span>about me</span>
+        </a>
+        <i class="sep" aria-hidden="true"></i>
+        <a href="#sjekka" data-panel="sjekka">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M9 4h14v24l-3.5-2.5L16 28l-3.5-2.5L9 28z"/><path d="M13 10h6M13 14.5h6M13 19h3"/></svg>
+            <span>sjekka</span>
+        </a>
+        <a href="#stud" data-panel="stud">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M8 5h14a3 3 0 0 1 3 3v19H11a3 3 0 0 1-3-3z"/><path d="M8 24a3 3 0 0 1 3-3h14M13 10h7"/></svg>
+            <span>stud</span>
+        </a>
+        <a href="#alfred" data-panel="alfred">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M13 13.5 4 9v14l9-4.5M19 13.5 28 9v14l-9-4.5"/><rect x="13" y="12" width="6" height="8" rx="2"/></svg>
+            <span>alfred</span>
+        </a>
+        <a href="#pulse" data-panel="pulse">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 27S5 20.5 5 12.5A6 6 0 0 1 16 9.200a6 6 0 0 1 11 3.300C27 20.500 16 27 16 27z"/><path d="M9 16h4l2-4 3 7 2-3h3"/></svg>
+            <span>pulse</span>
+        </a>
+        <i class="sep" aria-hidden="true"></i>
+        <a href="#ai" data-panel="ai">
+            <svg viewBox="0 0 32 32" aria-hidden="true"><path stroke-width="2.2" d="M16.0 13.0L16.0 5.0M17.6 13.5L20.6 8.8M18.7 14.8L25.6 11.6M19.0 16.4L24.9 17.3M18.3 18.0L24.3 23.2M16.8 18.9L18.3 23.7M15.2 18.9L13.2 25.6M13.7 18.0L8.8 22.2M13.0 16.4L5.1 17.6M13.3 14.8L8.3 12.5M14.4 13.5L10.6 7.6"/></svg>
+            <span>how I build with AI</span>
+        </a>
+    </nav>
+
+    <main class="stage">
+        <div class="object">
+            <canvas id="object" aria-hidden="true"></canvas>
+        </div>
+
+        <div class="panels">
+
+        <section id="about" class="panel">
+            <p class="kicker">Oslo, Norway · graduating summer 2027</p>
+            <h1>Haakon Meyer Tischbein</h1>
+            <p class="lede">I'm in my last year of Applied Computer Technology at OsloMet. Next to my studies I've built four apps that I use every day, and I run the server they live on.</p>
+            <p class="sub">I'm looking for a full-time job in DevOps, platform or backend engineering from summer 2027.</p>
+
+            <h3 class="first">What sets me apart</h3>
+
+            <ul class="why">
+                <li><b>My projects are in production.</b> All four apps run on a VPS that I look after myself. Deploys go through CI with a health check, and roll back if it fails. The containers are locked down and can only be reached through a Cloudflare tunnel.</li>
+                <li><b>I use what I build.</b> <a href="#stud" data-goto="stud">stud</a> is how I studied for my exams this autumn. <a href="#alfred" data-goto="alfred">alfred</a> plans my days and <a href="#pulse" data-goto="pulse">pulse</a> coaches my runs. <a href="#sjekka" data-goto="sjekka">sjekka</a> is the one that's open to everyone.</li>
+                <li><b>I build with AI, and I'm open about it.</b> Claude wrote most of the code in these apps. I decide what gets built and how it's put together, and I review what comes back. I've written up <a href="#ai" data-goto="ai">how I work</a>.</li>
+                <li><b>I've had jobs where people depended on me.</b> In the army I was the battalion representative for 140 conscripts. After that I worked nights in a dementia unit.</li>
+            </ul>
+
+            <div class="actions">
+                <button type="button" class="pill primary reveal" data-a="haa" data-b="meti" data-c="hotmail.com">Show email</button>
+                <a class="pill" href="https://github.com/H44K0N">GitHub <span class="arrow">↗</span></a>
+            </div>
+
+            <h3>Experience</h3>
+            <dl class="cv">
+                <div><dt>2026</dt><dd><b>Volunteer, IT group, Øyafestivalen.</b> Helped set up the festival network: switches, antennas and mostly cabling.</dd></div>
+                <div><dt>2023 – now</dt><dd><b>On-call care assistant, Oslo Municipality.</b> At Vinderenhjemmet nursing home, next to my studies.</dd></div>
+                <div><dt>2023</dt><dd><b>Care assistant, Åmot Municipality.</b> Full-time in the dementia unit at Ryslingmoen, mostly on night shifts.</dd></div>
+                <div><dt>2019 – 2020</dt><dd><b>Norwegian Armed Forces, Army Medical Battalion.</b> Battalion representative for 140 conscripts, full-time, and operations assistant at command headquarters. I was promoted to Leading Private.</dd></div>
+                <div><dt>2017 – 2021</dt><dd><b>UCO Kjeller.</b> Assembled and maintained modular buildings. Full-time for six months in 2021, and during school holidays before that.</dd></div>
+            </dl>
+
+            <h3>Education</h3>
+            <dl class="cv">
+                <div><dt>2024 – 2027</dt><dd><b>BSc Applied Computer Technology, OsloMet.</b> Data Networks and Cloud Services, Operating Systems, Software Testing, Computer Security, Java programming, Interaction Design.</dd></div>
+            </dl>
+
+            <h3>Skills</h3>
+            <dl class="cv">
+                <div><dt>Infrastructure</dt><dd>Linux, Docker, Nginx, systemd, Cloudflare Tunnel and Access, GitHub Actions, cloud&#8209;init</dd></div>
+                <div><dt>Languages</dt><dd>Python, Java, Kotlin, C#, JavaScript, Bash, SQL</dd></div>
+                <div><dt>Frameworks</dt><dd>FastAPI, Spring Boot, ASP.NET Core, Jetpack Compose, React</dd></div>
+                <div><dt>Spoken</dt><dd>Norwegian, English</dd></div>
+            </dl>
+
+            <h3>Also built</h3>
+            <ul class="also">
+                <li><a href="https://github.com/H44K0N/dotfiles">dotfiles <span class="arrow">↗</span></a> My Hyprland setup, shared between two machines. It keeps track of installed packages and routes app audio into screen shares.</li>
+                <li><a href="https://github.com/H44K0N/pi">pi <span class="arrow">↗</span></a> A Raspberry Pi set up with cloud-init. It runs a few Docker services and a stats API, and reboots itself if the tunnel stays down.</li>
+                <li><a href="https://github.com/H44K0N/kolllektiv">kolllektiv <span class="arrow">↗</span></a> A chore rotation for the flat I shared. It ran on a tablet taped to the fridge.</li>
+            </ul>
+        </section>
+
+        <section id="sjekka" class="panel">
+            <p class="kicker"><span class="live">live</span> Web app · public</p>
+            <h2>sjekka</h2>
+            <p class="whylabel">Why I built it</p>
+            <p class="lede">I'm a student and money is tight. I wanted to compare my shopping lists across shops and see where it's actually cheapest.</p>
+            <p class="sub">You take a photo of a grocery receipt and the prices go into a shared database. Then you can look up what things cost in which shop.</p>
+            <a class="browser" href="https://sjekka.tischbein.dev" aria-label="Open the live sjekka demo">
+                <span class="chrome">sjekka.tischbein.dev <span class="arrow">↗</span></span>
+                <video muted loop playsinline preload="none" poster="../static/sjekka/poster.jpg?v=2" aria-hidden="true">
+                    <source data-src="../static/sjekka/preview.webm?v=2" type="video/webm">
+                    <source data-src="../static/sjekka/preview.mp4?v=2" type="video/mp4">
+                </video>
+            </a>
+            <ol class="flow" style="--n:4" aria-label="How a receipt is processed">
+                <li><b>Photo</b><span>of a receipt</span></li><li><b>Read</b><span>Gemini, against a strict schema</span></li><li><b>Queue</b><span>retries, duplicates, unit prices</span></li><li><b>Prices</b><span>one shared database</span></li>
+            </ol>
+            <ul class="points">
+                <li>Gemini has to answer in a fixed format. If a reading doesn't fit, it's thrown out and tried again, so bad data doesn't end up in the database.</li>
+                <li>CI deploys it to my server, checks that it's healthy and rolls back if it isn't.</li>
+            </ul>
+            <ul class="tags"><li>FastAPI</li><li>SQLite</li><li>Gemini</li><li>Docker</li><li>GitHub Actions</li></ul>
+            <div class="actions">
+                <a class="pill primary" href="https://sjekka.tischbein.dev">Open live demo <span class="arrow">↗</span></a>
+                <a class="pill" href="https://github.com/H44K0N/sjekka">Source <span class="arrow">↗</span></a>
+            </div>
+            <p class="built">Built with Claude Code. <a href="#ai" data-goto="ai">Here's how I work with it.</a></p>
+        </section>
+
+        <section id="stud" class="panel">
+            <p class="kicker"><span class="live">in daily use</span> Web + Android · private</p>
+            <h2>stud</h2>
+            <p class="whylabel">Why I built it</p>
+            <p class="lede">Every lecturer uses Canvas in their own way, and it's a mess. I got tired of hunting for files and deadlines, so I wanted all my courses to look the same.</p>
+            <p class="sub">stud pulls everything from my Canvas courses once an hour, keeps a copy of the files and sorts them into the same folders for every course. It also puts all the deadlines on one timeline. Later I added a daily study session and short audiobook chapters with a quiz after each one.</p>
+            <div class="webshots">
+                <figure><div class="browser"><span class="chrome">stud · courses and deadlines</span><img src="../static/shots/stud-web-home.webp" width="1380" height="900" loading="lazy" alt="stud's front page: three courses and one timeline of upcoming deadlines"></div><figcaption>All courses and their deadlines on one page</figcaption></figure>
+                <figure><div class="browser"><span class="chrome">stud · one course</span><img src="../static/shots/stud-web-course.webp" width="1380" height="630" loading="lazy" alt="A course page with the same folders as every other course: lectures, assignments, exercises, exams, readings"></div><figcaption>Every course gets the same folders</figcaption></figure>
+            </div>
+            <div class="shots">
+                <figure><img src="../static/shots/stud-today.webp" width="480" height="1068" loading="lazy" alt="stud's Today screen with the day's study session"><figcaption>Today's session</figcaption></figure>
+                <figure><img src="../static/shots/stud-chapter.webp" width="480" height="1068" loading="lazy" alt="An audiobook chapter playing, with its learning goals"><figcaption>A five-minute chapter</figcaption></figure>
+                <figure><img src="../static/shots/stud-quiz.webp" width="480" height="1068" loading="lazy" alt="A three-question quiz after the chapter"><figcaption>Quiz on what you heard</figcaption></figure>
+            </div>
+            <p class="note">The screenshots show made-up courses. The real one is behind Cloudflare Access.</p>
+            <ol class="flow" style="--n:5" aria-label="How course material flows through stud">
+                <li><b>Canvas</b><span>every course, hourly, read-only</span></li><li><b>Mirror</b><span>files kept, hidden ones too</span></li><li><b>Sort</b><span>rules first, Claude for the rest</span></li><li><b>Study</b><span>daily session, cards, mock exams</span></li><li><b>Listen</b><span>spoken chapters, then a quiz</span></li>
+            </ol>
+            <ul class="points">
+                <li>It fetches assignments, modules, files, pages and announcements from Canvas. It also finds files that are only linked from inside a module or a page, and it keeps its copy if the lecturer removes something.</li>
+                <li>Some deadlines only exist as a sentence in an announcement. Claude reads those and adds them to the timeline, marked as inferred, with the sentence shown next to them.</li>
+                <li>If Claude is down or the monthly budget is used up, the sync still runs and the sorting falls back to plain rules.</li>
+                <li>Claude can read the same material through a read-only MCP server, which is how I ask questions about my own syllabus. The Android app works offline.</li>
+            </ul>
+            <ul class="tags"><li>Canvas API</li><li>FastAPI</li><li>SQLAlchemy</li><li>Claude API</li><li>MCP</li><li>Kotlin</li><li>Media3</li><li>Cloudflare Access</li></ul>
+            <p class="built">Built with Claude Code. <a href="#ai" data-goto="ai">Here's how I work with it.</a></p>
+        </section>
+
+        <section id="alfred" class="panel">
+            <p class="kicker"><span class="live">in daily use</span> Android + backend · private</p>
+            <h2>alfred</h2>
+            <p class="whylabel">Why I built it</p>
+            <p class="lede">I wanted less to think about. Figuring out what to do next takes energy, and I'd rather spend it on doing what needs to be done. With Alfred I can just get to work.</p>
+            <p class="sub">Alfred is a personal boss. It plans my week around exams, work and training, and reminds me when a block starts. My news feed stays locked until the day's blocks are done.</p>
+            <div class="shots">
+                <figure><img src="../static/shots/alfred-today.webp" width="480" height="1068" loading="lazy" alt="Alfred's Today screen with a study block in progress"><figcaption>Today</figcaption></figure>
+                <figure><img src="../static/shots/alfred-week.webp" width="480" height="1068" loading="lazy" alt="The planned week as a calendar"><figcaption>The planned week</figcaption></figure>
+                <figure><img src="../static/shots/alfred-proof.webp" width="480" height="1068" loading="lazy" alt="Three quick questions to prove a study block was done"><figcaption>A quick quiz before a block counts</figcaption></figure>
+            </div>
+            <p class="note">The screenshots use demo data.</p>
+            <ol class="flow" style="--n:4" aria-label="How Alfred is put together">
+                <li><b>State</b><span>one database</span></li><li><b>Rules</b><span>planning as plain code</span></li><li><b>LLM jobs</b><span>intake, briefing, quizzes</span></li><li><b>Phone</b><span>cached plan, its own alarms</span></li>
+            </ol>
+            <ul class="points">
+                <li>It all works with the language model turned off. The plan is made by normal code. The model only helps with the wording and with reading what I type in.</li>
+                <li>The app responds straight away, even when I'm offline. What I do is queued and sent to the server in the same order once the connection is back.</li>
+                <li>It reads deadlines from stud and training from pulse, so I barely have to enter anything myself.</li>
+            </ul>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Room</li><li>FastAPI</li><li>Claude API</li><li>Docker</li></ul>
+            <p class="built">Built with Claude Code. <a href="#ai" data-goto="ai">Here's how I work with it.</a></p>
+        </section>
+
+        <section id="pulse" class="panel">
+            <p class="kicker"><span class="live">in use</span> Android + backend · open source</p>
+            <h2>pulse</h2>
+            <p class="whylabel">Why I built it</p>
+            <p class="lede">I didn't find the official apps very intuitive, and some of the features I wanted are behind a paywall. So I made my own.</p>
+            <p class="sub">pulse is an interval coach for the Polar H10 chest strap. It shows my heart rate live and tells me out loud when I'm outside the target zone. Afterwards I can see how the session went and whether I'm improving over time.</p>
+            <div class="shots">
+                <figure><img src="../static/shots/pulse-live.webp" width="480" height="1068" loading="lazy" alt="Live heart rate of 181 inside the target zone during an interval"><figcaption>Live, in zone</figcaption></figure>
+                <figure><img src="../static/shots/pulse-summary.webp" width="480" height="1068" loading="lazy" alt="Summary of a 4x4 interval session with a heart-rate chart"><figcaption>After a 4×4 session</figcaption></figure>
+                <figure><img src="../static/shots/pulse-progress.webp" width="480" height="1068" loading="lazy" alt="Progress over the last weeks: sessions, time in zone, recovery trend"><figcaption>Progress over weeks</figcaption></figure>
+            </div>
+            <p class="note">The screenshots use simulated sessions.</p>
+            <ol class="flow" style="--n:4" aria-label="How a session flows through pulse">
+                <li><b>Strap</b><span>Polar H10 over Bluetooth</span></li><li><b>Engine</b><span>pure Kotlin, tested on simulated runs</span></li><li><b>Coach</b><span>voice cues and live screen</span></li><li><b>Sync</b><span>to my server</span></li>
+            </ol>
+            <ul class="points">
+                <li>The coaching logic doesn't depend on Android, so a whole workout can be replayed in a test without a strap or a phone.</li>
+                <li>It also copes with the boring problems, like the sensor dropping out, pausing, and the screen being off for most of a run.</li>
+            </ul>
+            <ul class="tags"><li>Kotlin</li><li>Jetpack Compose</li><li>Polar BLE SDK</li><li>Room</li><li>FastAPI</li></ul>
+            <div class="actions">
+                <a class="pill" href="https://github.com/H44K0N/pulse">Source <span class="arrow">↗</span></a>
+            </div>
+            <p class="built">Built with Claude Code. <a href="#ai" data-goto="ai">Here's how I work with it.</a></p>
+        </section>
+
+        <section id="ai" class="panel">
+            <p class="kicker">Method</p>
+            <h2>How I build with AI</h2>
+            <p class="lede">Claude wrote most of the code in these apps. I decide what to build and how it's put together, I review the work, and I run it in production. I'd rather be upfront about that.</p>
+            <ol class="steps">
+                <li>I write a brief first. Claude asks me questions before it writes any code, and my answers are saved as decisions.</li>
+                <li>We work out the architecture together. Claude suggests a design, I push back, and I make the final call on the big things, like what should be its own app and what runs where.</li>
+                <li>The app and the server agree on an API before anything is built. That way two agents can build each side at the same time.</li>
+                <li>Each agent works in its own clone, on its own branch. Before anything is merged, the tests are run again in a fresh clone and the sensitive code is read.</li>
+                <li>The rules are normal code with tests. The language model only gets small jobs where the output can be checked, and the apps still work without it.</li>
+                <li>Deploys go through CI with a health check and rollback. There are backups, and a cap on what the AI is allowed to spend.</li>
+            </ol>
+            <div class="actions">
+                <a class="pill primary" href="ai/">Read the longer version <span class="arrow">→</span></a>
+            </div>
+        </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <span>© 2026 Haakon Meyer Tischbein</span>
+        <span>Hosted on my own server · set in Libron</span>
+    </footer>
+
+    <script src="app.js?v=7" defer></script>
+</body>
+</html>
